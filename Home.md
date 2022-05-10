@@ -1,1 +1,1 @@
-Welcome to the Playlist-Manager-SMP wiki!
+Full documentation notes can be found at [PDF Manual](https://github.com/regorxxx/Playlist-Manager-SMP/blob/main/readmes/playlist_manager.pdf)
