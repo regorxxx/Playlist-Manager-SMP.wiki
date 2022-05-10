@@ -1,14 +1,10 @@
 * **Spider Monkey Panel 1.5.2 may crash -without known reason- at startup when trying to install the manager. The error will warn about script files not being found, although they are in place.** This is due to incorrect relative path handling on some systems. In such case, take a look at the ’ switchPaths.zip’, decompress it and follow its instructions. Scripts will be automatically edited to use absolute paths at script loading, thus fixing the problem. The cmd file (.bat) will have to be rerun on future playlist manager updates. Obviously this is only a workaround and a proper fix is expected on posterior SMP releases.
+
 * **Spider Monkey Panel may show a warning popup about a script being unresponsive**. This is due to internal checks avoid scripts blocking the entire software. Since some operations may need more time than usual, to avoid seeing the popup, it’s recommended to change the timer at configuration.
 ![Figure 127: Slow script warning at advanced configuration.](https://user-images.githubusercontent.com/83307074/167659463-08ac6796-85af-4d00-8d85-8438e1d705e3.png)
-* **Spider Monkey Panel (any version) may incorrectly identify code-page while reading**
-**text files**, thus reporting wrong values at some instances. This usually happens while reading
-playlist files or importing tracks lists, with track names or artists using exotic chars (¨a,ˆa, ...)
-getting corrupted. Multiple code checks have been added to minimize these situations in any
-case. See FAQ [VII].
-* **The instance manager will fail tracking panels if a panel crashes**, thus after reloading
-a panel, it will consider there is only one instance of Playlist Manager even if there are multiple
-ones. A restart of Foobar2000 is required to fix it or reloading all other Playlist Manager panels.
-Note this is only a temporal problem (until next startup) and it only affects cache calculation
-in any case (if it needs to be re-calculated, it will be done on all the panels in parallel).
+
+* **Spider Monkey Panel (any version) may incorrectly identify code-page while reading text files**, thus reporting wrong values at some instances. This usually happens while reading playlist files or importing tracks lists, with track names or artists using exotic chars (¨a,ˆa, ...) getting corrupted. Multiple code checks have been added to minimize these situations in any case.
+
+* **The instance manager will fail tracking panels if a panel crashes**, thus after reloading a panel, it will consider there is only one instance of Playlist Manager even if there are multiple ones. A restart of Foobar2000 is required to fix it or reloading all other Playlist Manager panels. Note this is only a temporal problem (until next startup) and it only affects cache calculation in any case (if it needs to be re-calculated, it will be done on all the panels in parallel).
+
 * **Playlist files can not be restored on network drives**. Network drives don’t have Recycle Bin by default, so files are permanently deleted without possible restoration. This affects to deleted playlist files before updating, backups, etc. As a workaround, the Recycle Bin may be configured to include additional folders/drives. No further support will be given related to this (not an script related topic).
