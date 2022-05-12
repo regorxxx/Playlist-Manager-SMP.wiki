@@ -1,4 +1,4 @@
-Welcome to the World-Map-SMP wiki. 
+Welcome to the Playlist-Manager-SMP wiki. 
 
 This is a basic wiki which covering only the basic steps of installation (see the index).
 
