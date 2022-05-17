@@ -11,7 +11,7 @@ Since some operations may need more time than usual, to avoid seeing the popup, 
 ![Figure 127: Slow script warning at advanced configuration.](https://user-images.githubusercontent.com/83307074/167659463-08ac6796-85af-4d00-8d85-8438e1d705e3.png)
 
 ## Spider Monkey Panel may incorrectly identify code-page while reading text files
-Reporting wrong values at some instances. This usually happens while reading playlist files or importing tracks lists, with track names or artists using exotic chars (¨a,ˆa, ...) getting corrupted. Multiple code checks have been added to minimize these situations in any case.
+Reporting wrong values at some instances. This usually happens while reading playlist files or importing tracks lists, with track names or artists using exotic chars (ä,â, ...) getting corrupted. Multiple code checks have been added to minimize these situations in any case.
 
 ## The instance manager will fail tracking panels if a panel crashes
 Thus after reloading a panel, it will consider there is only one instance of Playlist Manager even if there are multiple ones. A restart of Foobar2000 is required to fix it or reloading all other Playlist Manager panels. Note this is only a temporal problem (until next startup) and it only affects cache calculation in any case (if it needs to be re-calculated, it will be done on all the panels in parallel).
