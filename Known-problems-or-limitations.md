@@ -18,3 +18,6 @@ Thus after reloading a panel, it will consider there is only one instance of Pla
 
 ## Playlist files can not be restored on network drives
 Network drives don’t have Recycle Bin by default, so files are permanently deleted without possible restoration. This affects to deleted playlist files before updating, backups, etc. As a workaround, the Recycle Bin may be configured to include additional folders/drives. No further support will be given related to this (not an script related topic).
+
+## Folder backup (7za) is not working as expected
+CMD tools may fail on Unix systems when using Wine prefixes. In particular, for 7za, since the binaries are run via command line using bat files, SO Architecture must be matched (x64, ...). Some measures have been taken to account for it automatically, since the 64 bit binaries are preferred for performance. No further support will be given (although it's possible to replace the 64 bit binaries with 32 bits versions).
