@@ -5,4 +5,4 @@ This is a basic wiki which covering only the basic steps of installation (see th
 For further support, please use the [Issues tracker](https://github.com/regorxxx/Playlist-Manager-SMP/issues).
 
 # See Readme
-Full documentation notes can be found at the [PDF Manual](https://github.com/regorxxx/Playlist-Manager-SMP/blob/main/readmes/playlist_manager.pdf).
+Full documentation notes can be found at the <a href="https://github.com/regorxxx/Playlist-Manager-SMP/raw/main/readmes/playlist_manager.pdf" target="_blank" class="image fit" type="application/pdf">PDF Manual.</a>
