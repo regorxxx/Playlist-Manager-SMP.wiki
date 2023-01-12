@@ -22,6 +22,9 @@ on the ’.ttf’ files and then selecting the ’install’ option (requires Ad
 ## Portable installations tip
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations. For more info see the [PDF Manual](https://github.com/regorxxx/Playlist-Manager-SMP/blob/main/readmes/playlist_manager.pdf).
 
+## Multiple panels
+Multiple panels are allowed without any special requisite. Note all panels will use by default the same cache (to speedup their processing). Some features may require every panel to have different names, it will be warned via popups.
+
 ## Updating from older script versions
 There is nothing special to do but following the standard installation steps and overwriting all files as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
 
