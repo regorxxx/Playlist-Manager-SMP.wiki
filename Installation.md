@@ -23,7 +23,7 @@ on the ’.ttf’ files and then selecting the ’install’ option (requires Ad
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations. For more info see the [PDF Manual](https://github.com/regorxxx/Playlist-Manager-SMP/blob/main/readmes/playlist_manager.pdf).
 
 ## Updating from older script versions
-There is nothing special to do but following the standard installation steps and overwriting all ciles as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
+There is nothing special to do but following the standard installation steps and overwriting all files as needed. In case an update changes something or requires an additional step, that will be warned on the release itself.
 
 ## Nightly versions
 it's possible to download the more recent version directly from the repository, instead of the releases page. In such case it's possible that some changes are not fully tested; the list of "unreleased" changes is always shown -and updated- at the [changelog](https://github.com/regorxxx/Playlist-Manager-SMP/blob/main/CHANGELOG.md). The installation instructions are the same than the other cases. To download the current repository, look below:
