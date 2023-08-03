@@ -1,7 +1,7 @@
 # As package (recommended)
 **Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
 
-Download the package zip file at the releases page, and import the file 'as is' using the package manager at the Spider Monkey Panel Configuration window. If any popup is shown, take your time reading them. They must be closed before closing the Spider Monkey related windows. Then, after managing all popups, close all Spider Monkey Panel windows by clicking 'ok'. Not following this exact order may lead to crashes.
+Download the package zip file at the releases page, and import the file 'as is' using the package manager at the Spider Monkey Panel Configuration window. Then close these SMP windows and follow the instructions at the UI.
 
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
