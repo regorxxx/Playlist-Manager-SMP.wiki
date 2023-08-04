@@ -5,6 +5,13 @@ Download the package zip file at the releases page, and import the file 'as is' 
 
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
+Additionally, some fonts are required on the system. They can installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
+- Font Awesome (v4.7.0 or greater): found at ’.\ resources\fontawesome-webfont.ttf’
+
+Dependencies may be found at the package folder, by clicking at ’Open folder’ on the ’Script Package Manager’ window:
+
+![layout_04](https://github.com/regorxxx/Playlist-Manager-SMP/assets/83307074/5d3ef079-c7e9-481c-b49f-8f8cf4e3c776)
+
 # As script file (not recommended)
 **Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
 
@@ -15,14 +22,9 @@ Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scr
 * For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts˙..’
 
 ## Note on upgraded portable installations
-If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it, where they should reside (instead of the root of foobar2000 installation
-path). If you don’t move all the configuration folders/files, then, on startup, default values will be used for things not found, probably ”losing” the theme or other customization. You may ”fix” it later moving the missing files which still reside in the root. May take some tries to do them all.
+If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it (ask for support at the forums in this case).
 
-* Some native folders and files which must be moved include: index-data, js_data, component-updates, configuration, crash_reports, user-components, foo_spider-monkey_panel, library, playlists, theme.fth, LargeFieldsConfig.txt, version.txt
-* Some extra folders from other components which must be moved include (non extensive list): autobackup, dvda_metabase, foo_httpcontrol data, foo_youtube, images, lastfm, python, sacd_metabase, vst-presets, yttm, minibar.db, playlist-tree-0.pts, playlist-tree-1.pts
-
-Additionally, some fonts are required on the system. They can installed by double clicking
-on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
+Additionally, some fonts are required on the system. They can installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
 
 * Font Awesome: found at ’.\ resources\fontawesome-webfont.ttf’
 
