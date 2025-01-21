@@ -3,7 +3,7 @@
 
 Download the package zip file at the releases page, and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window.The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
 
-![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac) ![image](https://github.com/user-attachments/assets/aeadaaf7-5d91-4cb6-9ce0-13a257936ec6)
+![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac)![image](https://github.com/user-attachments/assets/aeadaaf7-5d91-4cb6-9ce0-13a257936ec6)
 
 Click on 'Import' and load the package zip file previously downloaded. Then select it at the list (as shown on the right window).
 
