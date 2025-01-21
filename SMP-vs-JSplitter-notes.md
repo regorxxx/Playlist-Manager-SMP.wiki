@@ -1,0 +1,14 @@
+As noted on the [ installation page](./Installation), both **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/)** and **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378)** components are compatible.
+
+A few notes about these components:
+* To simplify, JSplitter can be considered a component merging a Splitter element + SMP panel within the same UI panel. As splitter, it may contain multiple child panels. People with some kind of JS knowledge or advanced UI needs will surely prefer tinkering with JSplitter.
+* All existing SMP scripts until 2024 are 100% compatible with both components. JSplitter introduces a few new methods which has not been used by devs at the moment, but some kind of compatibility layer or feature check instead of crashing is a reasonable expectation if this changes.
+* Both may be installed and actively used at the same time on a foobar2000 instance. This also applies to any other JS component, like JSP3.
+* SMP only supports x32 architecture, while JSplitter has components for both x32 and x64 architectures. Therefore people migrating to foobar2000 v2+ x64 may want to use JSplitter to continue using their SMP scripts.
+* JSplitter uses a more modern JS engine than SMP so some performance improvements may be expected.
+* Installation steps and paths are exactly the same on both components.
+* Each one has its own settings at the advanced preferences window, it's own package repository, etc.
+![image](https://github.com/user-attachments/assets/9c7adff6-e255-4b92-9429-dff61cbce75d)
+* A non-official support thread for JSplitter may be found at [HydrogenAudio forum](https://hydrogenaud.io/index.php/topic,126743.0.html).
+
+
