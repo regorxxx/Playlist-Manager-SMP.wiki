@@ -1,14 +1,20 @@
 # As package (recommended)
-**Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
+**[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
-Download the package zip file at the releases page, and import the file 'as is' using the package manager at the Spider Monkey Panel Configuration window. Then close these SMP windows and follow the instructions at the UI.
+Download the package zip file at the releases page, and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window.The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
+
+![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac) ![image](https://github.com/user-attachments/assets/aeadaaf7-5d91-4cb6-9ce0-13a257936ec6)
+
+Click on 'Import' and load the package zip file previously downloaded. Then select it at the list (as shown on the right window).
 
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
-Additionally, some fonts are required on the system. They can installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
+Close all these SMP windows and follow the instructions at the UI.
+
+**Additionally, some fonts are required on the system**. They can installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
 - Font Awesome (v4.7.0 or greater): found at ’.\ resources\fontawesome-webfont.ttf’
 
-Dependencies may be found at the package folder, by clicking at ’Open folder’ on the ’Script Package Manager’ window:
+Dependencies can be found at the package folder (within the '_resources' subfolder'), by clicking at ’Open folder’ on the ’Package Manager’ window:
 
 ![layout_04](https://github.com/regorxxx/Playlist-Manager-SMP/assets/83307074/5d3ef079-c7e9-481c-b49f-8f8cf4e3c776)
 
