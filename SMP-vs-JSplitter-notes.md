@@ -2,6 +2,9 @@ As noted on the [ installation page](./Installation), both **[Spider Monkey Pane
 
 A few notes about these components:
 * To simplify, JSplitter can be considered a component merging a Splitter element + SMP panel within the same UI panel. As splitter, it may contain multiple child panels. People with some kind of JS knowledge or advanced UI needs will surely prefer tinkering with JSplitter.
+* In SMP there is only a panel/window per 'script host'. 
+* In JSplitter there is a'background panel' which can host a script file/package. And also may contain multipl efloating windows within it (usually hosting other kind of panels, but it's also possible to have multiple JSplitter windows recursively added as shown below).
+![image](https://github.com/user-attachments/assets/c6fa2db5-c7f1-4aa3-a055-cce53f786920)
 * All existing SMP scripts until 2024 are 100% compatible with both components. JSplitter introduces a few new methods which has not been used by devs at the moment, but some kind of compatibility layer or feature check instead of crashing is a reasonable expectation if this changes.
 * Both may be installed and actively used at the same time on a foobar2000 instance. This also applies to any other JS component, like JSP3.
 * SMP only supports x32 architecture, while JSplitter has components for both x32 and x64 architectures. Therefore people migrating to foobar2000 v2+ x64 may want to use JSplitter to continue using their SMP scripts.
