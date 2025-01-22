@@ -12,6 +12,6 @@ A few notes about these components:
 * Installation steps and paths are exactly the same on both components.
 * Each one has its own settings at the advanced preferences window, it's own package repository, etc.
 ![image](https://github.com/user-attachments/assets/9c7adff6-e255-4b92-9429-dff61cbce75d)
-* A non-official support thread for JSplitter may be found at [HydrogenAudio forum](https://hydrogenaud.io/index.php/topic,126743.0.html).
+* A non-official support thread for JSplitter may be found at [Hydrogenaudio forum](https://hydrogenaud.io/index.php/topic,126743.0.html).
 
 
