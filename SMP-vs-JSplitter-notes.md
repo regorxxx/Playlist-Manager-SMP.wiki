@@ -15,6 +15,6 @@ A few notes about these components:
 
 ![image](https://github.com/user-attachments/assets/9c7adff6-e255-4b92-9429-dff61cbce75d)
 * A non-official support thread for JSplitter may be found at [Hydrogenaudio forum](https://hydrogenaud.io/index.php/topic,126743.0.html).
-* Panel's properties from both components can are interchangeable. i.e. They can be exported and/or imported in both of them. This may be used to create backups or to transition from one component to the other -when replacing panels- without losing any setting.
+* Panel's properties from both components are interchangeable. i.e. They can be exported and/or imported in both of them. This may be used to create backups or to transition from one component to the other -when replacing panels- without losing any setting.
 
 ![image](https://github.com/user-attachments/assets/53cb28c4-e40f-4d29-a9f9-121db37f2431)
