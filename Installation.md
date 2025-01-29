@@ -19,19 +19,19 @@ Dependencies can be found at the package folder (within the '_resources' subfold
 ![layout_04](https://github.com/regorxxx/Playlist-Manager-SMP/assets/83307074/5d3ef079-c7e9-481c-b49f-8f8cf4e3c776)
 
 # As script file (not recommended)
-**Spider Monkey Panel 1.6.1 or higher is required**. Only stable releases are supported.
+**[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
 Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’playlist_manager.js’ into a SMP panel within foobar.
 
 * For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
 * For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
-* For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts˙..’
+* For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts\...’
 
 # Portable installations tip
-When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations. For more info see the [PDF Manual](https://github.com/regorxxx/Playlist-Manager-SMP/blob/main/readmes/playlist_manager.pdf).
+When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations. For more info see the [PDF Manual](https://github.com/regorxxx/Playlist-Manager-SMP/raw/main/readmes/playlist_manager.pdf).
 
 ## Note on upgraded portable installations
-If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it (ask for support at the forums in this case).
+If you upgraded to >1.6 from an older portable version then it may be possible that the ’profile’ folder does not exist. In such case you have to create it and move all the configuration folders/files to it (ask for support at the forum in this case).
 
 # Multiple panels
 Multiple panels are allowed without any special requisite. Note all panels will use by default the same cache (to speedup their processing). Some features may require every panel to have different names, it will be warned via popups.
