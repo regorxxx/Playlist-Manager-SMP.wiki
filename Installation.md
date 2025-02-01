@@ -17,7 +17,9 @@ Close all these SMP windows and follow the instructions at the UI.
 - Segoe UI: should already come with Windows, otherwise found at ’.\resources\fonts\Segoe UI.zip’.
 - Tahoma: should already come with Windows.
 
-Dependencies can be found at the package folder (within the '_resources' subfolder), by clicking at ’Open folder’ on the ’Package Manager’ window:
+If any font is missing, warnings will be shown with popups and instructions to fix it.
+
+In general, dependencies can be found at the package folder (within the '_resources' subfolder), by clicking at ’Open folder’ on the ’Package Manager’ window:
 
 ![layout_04](https://github.com/regorxxx/Playlist-Manager-SMP/assets/83307074/5d3ef079-c7e9-481c-b49f-8f8cf4e3c776)
 
