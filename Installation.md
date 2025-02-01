@@ -12,7 +12,10 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 Close all these SMP windows and follow the instructions at the UI.
 
 **Additionally, some fonts are required on the system**. They can be installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
-- Font Awesome (v4.7.0 or greater): found at ’.\resources\fontawesome-webfont.ttf’
+- Font Awesome (v4.7.0 or greater): found at ’.\resources\fonts\Font Awesome 4.ttf’.
+- Arial Unicode MS: should already come with Windows, otherwise found at ’.\resources\fonts\Arial Unicode MS.ttf’.
+- Segoe UI: should already come with Windows, otherwise found at ’.\resources\fonts\Segoe UI.zip’.
+- Tahoma: should already come with Windows.
 
 Dependencies can be found at the package folder (within the '_resources' subfolder), by clicking at ’Open folder’ on the ’Package Manager’ window:
 
