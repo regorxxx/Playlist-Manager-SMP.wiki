@@ -11,6 +11,7 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 
 Close all these SMP windows and follow the instructions at the UI.
 
+# Dependencies
 **Additionally, some fonts are required on the system**. They can be installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
 - Font Awesome (v4.7.0 or greater): found at ’.\resources\fonts\Font Awesome 4.ttf’.
 - Arial Unicode MS: should already come with Windows, otherwise found at ’.\resources\fonts\Arial Unicode MS.ttf’.
@@ -26,7 +27,7 @@ In general, dependencies can be found at the package folder (within the '_resour
 # As script file (not recommended)
 **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
-Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’playlist_manager.js’ into a SMP panel within foobar.
+Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’playlist_manager.js’ into a SMP panel within foobar. You will have to install any dependencies found within the '_resources' subfolder.
 
 * For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
 * For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
