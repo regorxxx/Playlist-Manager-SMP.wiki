@@ -1,3 +1,8 @@
+# Script host
+First thing required is a component which will host the script files (in JS language) provided by this repository; this component adds new UI panels which may be added to any layout to load such scripts. In resume, these are the following steps:
+1. Download and install a script host component.
+2. Add a script host panel to your UI layout.
+3. Download and install the script files (as [package](https://github.com/regorxxx/Playlist-Manager-SMP/wiki/Installation#as-package-recommended) or file). 
 ## Spider Monkey Panel (SMP) / JSplitter
 **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
@@ -11,13 +16,16 @@ An SMP or JSplitter panel must be added to the current layout anywhere on the UI
 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/c0e63f70-547a-4d34-9bcb-6f936afa39bc)
 
-Multiple SMP or JSplitter panels can be added to a layout (being totally independent entities), therefore multiple script panels may be added. After a panel has been added to the current UI, it must be configured to load the main script file (different for every script/package), either as package or file (as required on the instructions below). It can be done by right clicking on the blank SMP/JSplitter panel.
+Multiple SMP or JSplitter panels can be added to a layout (being totally independent entities), therefore multiple script panels may be added. 
+
+After a panel has been added to the current UI, it must be configured to load the main script file (**different for every script/package**), either as package or file (**as required on the next steps below**). It can be done by right clicking on the blank SMP/JSplitter panel.
 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
 **Set an unique name for the panel so popups can use it instead of panel UUIDs.**
 
-# As package (recommended)
+# Scripts files and dependencies
+## As package (recommended)
 Download the package zip file at the releases page, and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window. The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
 
 ![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac)![image](https://github.com/user-attachments/assets/6634296c-f36d-41c8-839e-c3d8e6909fb3)
@@ -26,16 +34,18 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 
 ![image](https://user-images.githubusercontent.com/83307074/236961773-89e1ac08-f06b-486d-bb84-f9226896d60d.png)
 
-Close all these SMP windows and follow the instructions at the UI.
+Close all these SMP/JSplitter windows and follow the instructions at the UI.
 
-# As script file (not recommended)
-Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’playlist_manager.js’ into a SMP panel within foobar. You will have to install any dependencies found within the '_resources' subfolder.
+## As script file (not recommended)
+Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’playlist_manager.js’ into a SMP/JSplitter panel within foobar. You will have to install any dependencies found within the '_resources' subfolder.
 
 * For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
 * For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
 * For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts\...’
 
-# Dependencies
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
+
+## Dependencies
 **Additionally, some fonts are required on the system**. They can be installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
 - Font Awesome (v4.7.0 or greater): found at ’.\resources\fonts\Font Awesome 4.ttf’.
 - Arial Unicode MS: should already come with Windows, otherwise found at ’.\resources\fonts\Arial Unicode MS.ttf’.
