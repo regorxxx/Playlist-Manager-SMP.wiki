@@ -5,6 +5,7 @@ All my Scripts are 100% compatible with Unix systems although some points should
 *  At some point the script may use external CMD tools which must be compatible with 32 bit systems in Wine (since that’s the most popular version, with IE).
 * Script may throw an error after installation (either a foobar2000 crash or panel crash) due to ’missing files’. Check 'Known problems' section.
 * Wine installations are specially sensitive to missing files, wrong paths, etc. which may lead to crashes or bugs usually not found on Windows installations. Have that in mind and double check your installation procedure before reporting an error.
+* Paths [folders] with dots may give problems in some cases. Whenever possible, try to place foobar and its profile folder into paths without dots.
 * All scripts try to use Wine-friendly methods, focusing on configuration settings that can be changed via menus or the UI panel, instead of using HTML (which only works on Windows), known working fonts, etc.
 * Please read [SMP Wine page](https://theqwertiest.github.io/foo_spider_monkey_panel/docs/faq/wine/) and feel free to report (to me) any additional problem with these scripts.
 * Read [Wine foobar2000 thread](https://hydrogenaud.io/index.php/topic,54933/) for more info and tips.
