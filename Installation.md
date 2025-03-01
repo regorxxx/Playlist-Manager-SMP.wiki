@@ -1,6 +1,23 @@
-# As package (recommended)
+## Spider Monkey Panel (SMP) / JSplitter
 **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
+For SMP, It's recommended to download this [mod version](https://github.com/regorxxx/foobar2000-assets/raw/main/Spider%20Monkey%20Panel/foo_spider_monkey_panel-v1.6.1-mod.fb2k-component) which includes some improvements (see [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Spider%20Monkey%20Panel)). This same version is available on every new release of my scripts (so there is no need to redownload or reinstall it, and you can totally ignore it if using JSplitter).
+
+Add the component to your foofar2000 installation at the Preferences\Components section. Then click install and load the component file.
+
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/5406892f-4927-4eee-a466-a42622a79dce)
+
+An SMP or JSplitter panel must be added to the current layout anywhere on the UI. There are some minor differences between the Default UI (DUI) and Columns UI (CUI), but in both cases the layout can be edited using the menu ’View\Layout\Live editing’:
+
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/c0e63f70-547a-4d34-9bcb-6f936afa39bc)
+
+Multiple SMP or JSplitter panels can be added to a layout (being totally independent entities), therefore multiple script panels may be added. After a panel has been added to the current UI, it must be configured to load the main script file (different for every script/package), either as package or file (as required on the instructions below). It can be done by right clicking on the blank SMP/JSplitter panel.
+
+![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
+
+**Set an unique name for the panel so popups can use it instead of panel UUIDs.**
+
+# As package (recommended)
 Download the package zip file at the releases page, and import the file 'as is' using the 'Package manager' at the Spider Monkey Panel/JSplitter Configuration window. The 'Package manager' can be found at the panel menu (**Shift + Win + R. Click anywhere on the panel**), at 'Configure panel...'.
 
 ![image](https://github.com/user-attachments/assets/4026258e-d456-40de-94d1-9187b94cdeac)![image](https://github.com/user-attachments/assets/6634296c-f36d-41c8-839e-c3d8e6909fb3)
@@ -11,6 +28,13 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 
 Close all these SMP windows and follow the instructions at the UI.
 
+# As script file (not recommended)
+Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’playlist_manager.js’ into a SMP panel within foobar. You will have to install any dependencies found within the '_resources' subfolder.
+
+* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
+* For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
+* For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts\...’
+
 # Dependencies
 **Additionally, some fonts are required on the system**. They can be installed by double clicking on the ’.ttf’ files and then selecting the ’install’ option (requires Admin rights):
 - Font Awesome (v4.7.0 or greater): found at ’.\resources\fonts\Font Awesome 4.ttf’.
@@ -20,18 +44,9 @@ Close all these SMP windows and follow the instructions at the UI.
 
 If any font is missing, warnings will be shown with popups and instructions to fix it.
 
-In general, dependencies can be found at the package folder (within the '_resources' subfolder), by clicking at ’Open folder’ on the ’Package Manager’ window:
+In general -for all my scripts-, dependencies can be found within the '_resources' subfolder. This subfolder may be found within your downloaded files (for script file installations) and at the package folder (by clicking at ’Open folder’ on the ’Package Manager’ window) for packages:
 
 ![layout_04](https://github.com/regorxxx/Playlist-Manager-SMP/assets/83307074/5d3ef079-c7e9-481c-b49f-8f8cf4e3c776)
-
-# As script file (not recommended)
-**[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
-
-Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’playlist_manager.js’ into a SMP panel within foobar. You will have to install any dependencies found within the '_resources' subfolder.
-
-* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
-* For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
-* For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts\...’
 
 # Portable installations tip
 When the script finds it’s being loaded within a portable installation, it will set the default paths using relative paths. It will also warn with popups and/or the console about the -non recommended use of absolute paths on portable installations. For more info see the [PDF Manual](https://github.com/regorxxx/Playlist-Manager-SMP/raw/main/readmes/playlist_manager.pdf).
