@@ -1,9 +1,9 @@
 # Script host
 First thing required is a component which will host the script files (in JS language) provided by this repository; this component adds new UI panels which may be added to any layout to load such scripts. In resume, these are the following steps:
-1. Download and install a script host component.
+1. Download and install a compatible script [host component](https://github.com/regorxxx/Playlist-Manager-SMP/wiki/Installation#spider-monkey-panel-smp--jsplitter).
 2. Add a script host panel to your UI layout.
 3. Download and install the script files (as [package](https://github.com/regorxxx/Playlist-Manager-SMP/wiki/Installation#as-package-recommended) or file). 
-## Spider Monkey Panel (SMP) / JSplitter
+## Spider Monkey Panel (SMP) / JSplitter installation
 **[Spider Monkey Panel](https://theqwertiest.github.io/foo_spider_monkey_panel/) 1.6.1+** or **[JSplitter](https://foobar2000.ru/forum/viewtopic.php?t=6378) 3.6.1.0+ is required.** Scripts are compatible with both components and both may be installed at the same time; check this [page for more info](./SMP-vs-JSplitter-notes).
 
 For SMP, It's recommended to download this [mod version](https://github.com/regorxxx/foobar2000-assets/raw/main/Spider%20Monkey%20Panel/foo_spider_monkey_panel-v1.6.1-mod.fb2k-component) which includes some improvements (see [here](https://github.com/regorxxx/foobar2000-assets/tree/main/Spider%20Monkey%20Panel)). This same version is available on every new release of my scripts (so there is no need to redownload or reinstall it, and you can totally ignore it if using JSplitter).
@@ -12,6 +12,7 @@ Add the component to your foofar2000 installation at the Preferences\Components 
 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/5406892f-4927-4eee-a466-a42622a79dce)
 
+## SMP / JSplitter UI layout and panel configuration
 An SMP or JSplitter panel must be added to the current layout anywhere on the UI. There are some minor differences between the Default UI (DUI) and Columns UI (CUI), but in both cases the layout can be edited using the menu ’View\Layout\Live editing’:
 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/c0e63f70-547a-4d34-9bcb-6f936afa39bc)
