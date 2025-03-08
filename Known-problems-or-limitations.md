@@ -1,7 +1,7 @@
 ## Crash at startup when trying to load the script on a panel on portable installs
 After loading a script into a panel, the panel may crash if foobar does not has the required [full] access to the folder where the scripts reside. This may happen in portable installations since Win 11 restrict permissions to folders outside 'Program Files' or 'Users'. Ask at foobar forums for support.
 
-## Crash -without known reason- at startup when trying to load the script on a panel
+## Crash -unknown reason- at startup when trying to load the script on a panel
 The error will warn about script files not being found, although they are in place. This is due to incorrect relative path handling on some systems. In such case, take a look at the ’_switchPaths.zip’, decompress it and follow its instructions. Scripts will be automatically edited to use absolute paths at script loading, thus fixing the problem. The cmd file (.bat) will have to be rerun on future playlist manager updates. Obviously this is only a workaround and a proper fix is expected on posterior SMP releases.
 
 ## Warning popup about a script being unresponsive
