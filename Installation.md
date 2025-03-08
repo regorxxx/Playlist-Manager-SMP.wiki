@@ -38,11 +38,14 @@ Click on 'Import' and load the package zip file previously downloaded. Then sele
 Close all these SMP/JSplitter windows and follow the instructions at the UI.
 
 ## As script file (not recommended)
-Copy all files from the zip into ’YOUR FOOBAR PROFILE PATH\scripts\SMP\xxx-scripts´. If the folders don’t exist, create them. Any other path WILL NOT work without editing the scripts. (see ’_TIPS_and_INSTALLATION_vX.X.jpg’). Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**playlist_manager.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration). You will have to install any dependencies found within the '_resources' subfolder.
+Copy all files from the zip into a folder within foobar profile path. For ex: '[profile]\xxx-scripts\'. 
 
-* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\scripts\SMP\xxx-scripts\...’
-* For portable installations >= 1.6: ’.\foobar2000\profile\scripts\SMP\xxx-scripts\...’
-* For portable installations <= 1.5: ’.\foobar2000\scripts\SMP\xxx-scripts\...’
+* For standard installations: ’C:\Users\yourUser\AppData\Roaming\foobar2000\xxx-scripts\...’
+* For portable installations >= 1.6: ’.\foobar2000\profile\xxx-scripts\...’
+
+If there is no such path, create the required folder and copy the files there. 
+
+Multiple scripts may share some files (specially helpers) so overwrite if asked to do so. Then load the script named ’**playlist_manager.js**’ into a [SMP/JSplitter panel within foobar (as shown above)](./Installation#smp--jsplitter-ui-layout-and-panel-configuration). You will have to install any dependencies found within the '_resources' subfolder.
 
 ![image](https://github.com/regorxxx/Playlist-Tools-SMP/assets/83307074/dd62b2a5-1cb1-40ee-be8c-bd921e12ac6a)
 
